@@ -2,7 +2,7 @@
 
 **`ESTUDANTE DE ENGENHARIA DE SOFTWARE`**
 
-Génio Nassone Cossa, tenho 22 anos. Estudante do curso Licenciatura em Informática(Minor Engenharia de Software).
+Génio Nassone Cossa, tenho 23 anos. Estudante do curso Licenciatura em Informática(Minor Engenharia de Software).
 --
 
 ### 🤖 Linguagens e Tecnologias
